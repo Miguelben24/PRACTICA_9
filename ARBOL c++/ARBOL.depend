@@ -1,0 +1,37 @@
+# depslib dependency file v1.0
+1781195561 source:c:\users\usuario\documents\documentos 5to semestre\algoritmos y estructura de datos\practica_9_c++_2daunidad\arbol\main.cpp
+	"ArbolAcademico.hpp"
+	<chrono>
+	<random>
+	<algorithm>
+
+1781196526 c:\users\usuario\documents\documentos 5to semestre\algoritmos y estructura de datos\practica_9_c++_2daunidad\arbol\arbolacademico.hpp
+	<string>
+	<vector>
+	<queue>
+	<memory>
+	<optional>
+	<stdexcept>
+	<iostream>
+	<iomanip>
+	<algorithm>
+	<numeric>
+
+1781195561 source:c:\users\usuario\documents\documentos 5to semestre\algoritmos y estructura de datos\practica_9_c++_2daunidad\arbol c++\main.cpp
+	"ArbolAcademico.hpp"
+	<chrono>
+	<random>
+	<algorithm>
+
+1781282289 c:\users\usuario\documents\documentos 5to semestre\algoritmos y estructura de datos\practica_9_c++_2daunidad\arbol c++\arbolacademico.hpp
+	<string>
+	<vector>
+	<queue>
+	<memory>
+	<optional>
+	<stdexcept>
+	<iostream>
+	<iomanip>
+	<algorithm>
+	<numeric>
+
